@@ -1,68 +1,3 @@
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: powerline
-  binnames:
-    - fonts-powerline
-    - powerline
-    - powerline-doc
-    - python3-powerline
-  visiblename: powerline
-  version: 2.8.3
-  origversion: 2.8.3-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - jerome@riseup.net
-    - samueloph@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: powerline
-  binnames:
-    - fonts-powerline
-    - powerline
-    - powerline-doc
-    - python3-powerline
-  visiblename: powerline
-  version: 2.8.4
-  origversion: 2.8.4-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - jerome@riseup.net
-    - samueloph@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: powerline
-  binnames:
-    - fonts-powerline
-    - powerline
-    - powerline-doc
-    - python3-powerline
-  visiblename: powerline
-  version: 2.8.4
-  origversion: 2.8.4-2
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - jerome@riseup.net
-    - samueloph@debian.org
-  categories:
-    - misc
-- repo: artix
-  subrepo: world
-  srcname: powerline
-  binname: python-powerline
-  visiblename: python-powerline
-  version: 2.8.4
-  origversion: 2.8.4-1
-  status: newest
-  summary: python library for powerline
-  licenses:
-    - MIT
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: powerline
@@ -81,41 +16,6 @@
     - samueloph@debian.org
   categories:
     - misc
-- repo: pld
-  srcname: powerline
-  visiblename: powerline
-  version: 2.8.4
-  origversion: 2.8.4-2
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: powerline
-  binnames:
-    - fonts-powerline
-    - powerline
-    - powerline-doc
-    - python3-powerline
-  visiblename: powerline
-  version: 2.8.1
-  origversion: 2.8.1-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - jerome@riseup.net
-    - samueloph@debian.org
-  categories:
-    - fonts
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: powerline
-  binname: powerline-fonts
-  visiblename: powerline-fonts
-  version: 2.8.4
-  origversion: 2.8.4-4
-  status: newest
-  summary: Patched fonts for powerline
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: powerline
@@ -147,6 +47,17 @@
   origversion: 2.8.4-4
   status: newest
   summary: Statuslines and prompts for several applications including vim, zsh, bash, tmux, IPython, Awesome, i3 and Qtile
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: world
+  srcname: powerline
+  binname: vim-powerline
+  visiblename: vim-powerline
+  version: 2.8.4
+  origversion: 2.8.4-4.1
+  status: newest
+  summary: Vim plugin for powerline
   licenses:
     - MIT
 - repo: artix
@@ -158,28 +69,6 @@
   origversion: 2.8.4-1
   status: newest
   summary: vim plugin for powerline
-  licenses:
-    - MIT
-- repo: artix
-  subrepo: world
-  srcname: powerline
-  binname: powerline
-  visiblename: powerline
-  version: 2.8.4
-  origversion: 2.8.4-4.1
-  status: newest
-  summary: Statuslines and prompts for several applications including vim, zsh, bash, tmux, IPython, Awesome, i3 and Qtile
-  licenses:
-    - MIT
-- repo: artix
-  subrepo: world
-  srcname: powerline
-  binname: vim-powerline
-  visiblename: vim-powerline
-  version: 2.8.4
-  origversion: 2.8.4-4.1
-  status: newest
-  summary: Vim plugin for powerline
   licenses:
     - MIT
 - repo: artix
@@ -202,6 +91,28 @@
   origversion: 2.8.4-1
   status: newest
   summary: common files for python-powerline
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: world
+  srcname: powerline
+  binname: powerline
+  visiblename: powerline
+  version: 2.8.4
+  origversion: 2.8.4-4.1
+  status: newest
+  summary: Statuslines and prompts for several applications including vim, zsh, bash, tmux, IPython, Awesome, i3 and Qtile
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: world
+  srcname: powerline
+  binname: python-powerline
+  visiblename: python-powerline
+  version: 2.8.4
+  origversion: 2.8.4-1
+  status: newest
+  summary: python library for powerline
   licenses:
     - MIT
 - repo: debian_11
@@ -258,24 +169,12 @@
     - samueloph@debian.org
   categories:
     - misc
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: pld
   srcname: powerline
-  binnames:
-    - fonts-powerline
-    - powerline
-    - powerline-doc
-    - python3-powerline
   visiblename: powerline
   version: 2.8.4
-  origversion: 2.8.4-1
+  origversion: 2.8.4-2
   status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - jerome@riseup.net
-    - samueloph@debian.org
-  categories:
-    - fonts
 - repo: debian_14
   subrepo: forky/main
   srcname: powerline
@@ -412,24 +311,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: updates
-  srcname: powerline
-  binnames:
-    - powerline
-    - powerline-docs
-    - powerline-fonts
-    - vim-powerline
-    - tmux-powerline
-  visiblename: powerline
-  version: 2.8.4
-  origversion: 2.8.4-5.fc40
-  status: newest
-  summary: The ultimate status-line/prompt utility
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: powerline
   binnames:
@@ -447,7 +328,7 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: updates
   srcname: powerline
   binnames:
@@ -458,7 +339,7 @@
     - tmux-powerline
   visiblename: powerline
   version: 2.8.4
-  origversion: 2.8.4-5.fc41
+  origversion: 2.8.4-5.fc40
   status: newest
   summary: The ultimate status-line/prompt utility
   licenses:
@@ -477,6 +358,24 @@
   visiblename: powerline
   version: 2.8.4
   origversion: 2.8.4-1.fc41
+  status: newest
+  summary: The ultimate status-line/prompt utility
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: powerline
+  binnames:
+    - powerline
+    - powerline-docs
+    - powerline-fonts
+    - vim-powerline
+    - tmux-powerline
+  visiblename: powerline
+  version: 2.8.4
+  origversion: 2.8.4-5.fc41
   status: newest
   summary: The ultimate status-line/prompt utility
   licenses:
@@ -740,17 +639,6 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: powerline
-  binname: powerline-fonts
-  visiblename: powerline-fonts
-  version: 2.8.4
-  origversion: 2.8.4-4
-  status: newest
-  summary: Patched fonts for powerline
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: powerline
   binname: powerline
   visiblename: powerline
   version: 2.8.4
@@ -759,7 +647,7 @@
   summary: Statuslines and prompts for several applications including vim, zsh, bash, tmux, IPython, Awesome, i3 and Qtile
   licenses:
     - MIT
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: extra
   srcname: powerline
   binname: powerline-fonts
@@ -779,6 +667,17 @@
   origversion: 2.8.4-4
   status: newest
   summary: Vim plugin for powerline
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: powerline
+  binname: powerline-fonts
+  visiblename: powerline-fonts
+  version: 2.8.4
+  origversion: 2.8.4-4
+  status: newest
+  summary: Patched fonts for powerline
   licenses:
     - MIT
 - repo: manjaro_testing
@@ -801,6 +700,17 @@
   origversion: 2.8.4-4
   status: newest
   summary: Vim plugin for powerline
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: powerline
+  binname: powerline-fonts
+  visiblename: powerline-fonts
+  version: 2.8.4
+  origversion: 2.8.4-4
+  status: newest
+  summary: Patched fonts for powerline
   licenses:
     - MIT
 - repo: manjaro_unstable
@@ -1027,9 +937,10 @@
     - powerline-docs
     - vim-plugin-powerline
     - tmux-powerline
+    - powerline-tests
   visiblename: powerline
   version: 2.8.4
-  origversion: 2.8.4-3.6
+  origversion: 2.8.4-4.1
   status: newest
   summary: Status line and prompt utility
   licenses:
@@ -1065,6 +976,96 @@
   visiblename: powerline
   version: 2.8.4
   origversion: 2.8.4-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - jerome@riseup.net
+    - samueloph@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: powerline
+  binnames:
+    - fonts-powerline
+    - powerline
+    - powerline-doc
+    - python3-powerline
+  visiblename: powerline
+  version: 2.8.1
+  origversion: 2.8.1-4
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - jerome@riseup.net
+    - samueloph@debian.org
+  categories:
+    - fonts
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: powerline
+  binnames:
+    - fonts-powerline
+    - powerline
+    - powerline-doc
+    - python3-powerline
+  visiblename: powerline
+  version: 2.8.4
+  origversion: 2.8.4-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - jerome@riseup.net
+    - samueloph@debian.org
+  categories:
+    - fonts
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: powerline
+  binnames:
+    - fonts-powerline
+    - powerline
+    - powerline-doc
+    - python3-powerline
+  visiblename: powerline
+  version: 2.8.3
+  origversion: 2.8.3-4
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - jerome@riseup.net
+    - samueloph@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: powerline
+  binnames:
+    - fonts-powerline
+    - powerline
+    - powerline-doc
+    - python3-powerline
+  visiblename: powerline
+  version: 2.8.4
+  origversion: 2.8.4-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - jerome@riseup.net
+    - samueloph@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: powerline
+  binnames:
+    - fonts-powerline
+    - powerline
+    - powerline-doc
+    - python3-powerline
+  visiblename: powerline
+  version: 2.8.4
+  origversion: 2.8.4-2
   status: newest
   maintainers:
     - team+python@tracker.debian.org

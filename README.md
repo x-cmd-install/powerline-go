@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,896 · **Forks**: 282 · **Open issues**: 208 · **Contributors**: 86
+- **Stars**: 2,897 · **Forks**: 282 · **Open issues**: 208 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 152 · **Open PRs**: 27 · **Closed issues**: 147 · **Open issues**: 61 · **Commits**: 473
+- **Releases**: 42 · **Merged PRs**: 152 · **Open PRs**: 28 · **Closed issues**: 147 · **Open issues**: 61 · **Commits**: 473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 4 | 1 | 0 | 3 |
-| 360d | 2026-01-05 | 1 | 0 | 9 | 3 | 2 | 3 |
-| last720d | 2025-01-10 | 1 | 6 | 15 | 5 | 4 | 19 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 5 | 1 | 0 | 3 |
+| 360d | 2026-01-06 | 1 | 0 | 10 | 3 | 2 | 3 |
+| last720d | 2025-01-11 | 1 | 6 | 16 | 5 | 4 | 19 |
 
 ## Release assets
 
@@ -90,22 +90,6 @@ Lowest-scoring checks:
 | [powerline-go-windows-arm.exe](https://github.com/justjanne/powerline-go/releases/download/v1.26/powerline-go-windows-arm.exe) | 2.8 MiB | `native/win/x64` |
 | [powerline-go-windows-arm64.exe](https://github.com/justjanne/powerline-go/releases/download/v1.26/powerline-go-windows-arm64.exe) | 2.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **87** distros on [repology.org](https://repology.org/project/powerline-go). **66** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.8.4` | ✅ latest |
-| Debian 14 | `2.8.4` | ✅ latest |
-| Debian 13 | `2.8.4` | ✅ latest |
-| Ubuntu 26.04 LTS | `2.8.4` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.8.3` | ⚠️ outdated |
-| Arch | `2.8.4` | ✅ latest |
-| Fedora rawhide | `2.8.4` | ✅ latest |
-| Nix unstable | `2.8.4` | ✅ latest |
-| openSUSE Tumbleweed | `2.8.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for powerline-go lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `powerline-go` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -115,4 +99,4 @@ Install metadata for powerline-go lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:25:09Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:57:55Z._
